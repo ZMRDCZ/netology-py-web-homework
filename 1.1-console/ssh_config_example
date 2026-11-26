@@ -1,0 +1,5 @@
+Host my-reg-vps
+    HostName YOUR_SERVER_IP
+    User YOUR_SSH_USER
+    IdentityFile ~/.ssh/id_rsa
+    IdentitiesOnly yes
